@@ -1,0 +1,98 @@
+{"t": 1797686715.452072, "actor": "stage", "text": "1. Members create keys; the club collects a roster"}
+{"t": 1797686715.5443683, "actor": "alice", "text": "created member key 1d1fd13cd64b..."}
+{"t": 1797686715.6523468, "actor": "bob", "text": "created member key f745e6e47d3d..."}
+{"t": 1797686715.7566435, "actor": "carol", "text": "created member key 81390a946c07..."}
+{"t": 1797686715.8600812, "actor": "dave", "text": "created member key e9f296ef6899..."}
+{"t": 1797686715.9708478, "actor": "mallory", "text": "created member key 64245336aee1..."}
+{"t": 1797686715.9861574, "actor": "stage", "text": "2. Organizer creates the vote, with a budget that follows the result"}
+{"t": 1797686716.1275933, "actor": "organizer", "text": "created vote c4394387c38105dd: \"Robotics Club: spring budget\"", "election": "c4394387c38105dd"}
+{"t": 1797686716.1276276, "actor": "organizer", "text": "registration blocks 115-122, voting blocks 123-132, 4 members on roster"}
+{"t": 1797686716.1276503, "actor": "organizer", "text": "budget 0.2 ZEC goes automatically to the winning option's payee"}
+{"t": 1797686716.1276648, "actor": "organizer", "text": "published manifest + ballot box full viewing key (uviewregtest12hz7l07aa...)"}
+{"t": 1797686716.1435978, "actor": "stage", "text": "3. Registration: members get blind-signed credentials"}
+{"t": 1797686716.2305608, "actor": "organizer", "text": "ballot box open for vote c4394387c38105dd, watching shielded notes"}
+{"t": 1797686720.2795026, "actor": "bob", "text": "asked for a blind credential as member #1 (memo 462 B), tx 686ce723f796d99d...", "event": "req", "txid": "686ce723f796d99d6f84c05efd786611c1e5cbb731d254524398384372887254"}
+{"t": 1797686722.302673, "actor": "alice", "text": "asked for a blind credential as member #0 (memo 462 B), tx 27d371da4a18b0b5...", "event": "req", "txid": "27d371da4a18b0b5d2d76e0c5de2cc6657681bba147dca1095788e0489392f0f"}
+{"t": 1797686724.3392677, "actor": "dave", "text": "asked for a blind credential as member #3 (memo 462 B), tx eccb36e23bc4267e...", "event": "req", "txid": "eccb36e23bc4267e5fdac5ae5df3e2ce183d89810e80ce5f7b1d7248f3495251"}
+{"t": 1797686726.3671806, "actor": "carol", "text": "asked for a blind credential as member #2 (memo 462 B), tx fc953d36da78eb6a...", "event": "req", "txid": "fc953d36da78eb6a46a1e74b506bc004cee09d55695f6eb96ad91ca97a05e02f"}
+{"t": 1797686726.3842986, "actor": "stage", "text": "Attack 1: mallory (not on the roster) claims alice's seat"}
+{"t": 1797686728.5146873, "actor": "mallory", "text": "asked for a blind credential as member #0 (memo 462 B), tx 071630228790f868...", "event": "req", "txid": "071630228790f868a44f436be9232323ca4973f8f55bf34f5ddf0de0804b5155"}
+{"t": 1797686728.5362978, "actor": "stage", "text": "4. Voting: anonymous shielded ballots"}
+{"t": 1797686730.2930999, "actor": "organizer", "text": "alice proved roster membership (block 115): blind-signing credential", "event": "registered", "member": "alice"}
+{"t": 1797686730.3192384, "actor": "organizer", "text": "bob proved roster membership (block 115): blind-signing credential", "event": "registered", "member": "bob"}
+{"t": 1797686730.344044, "actor": "organizer", "text": "carol proved roster membership (block 115): blind-signing credential", "event": "registered", "member": "carol"}
+{"t": 1797686730.3701317, "actor": "organizer", "text": "dave proved roster membership (block 115): blind-signing credential", "event": "registered", "member": "dave"}
+{"t": 1797686736.9359596, "actor": "organizer", "text": "sent 4 blind-signed credential(s) in shielded tx 40fa93242ceb84b0...", "event": "tokens", "txid": "40fa93242ceb84b0fc8e0fe356eb2ce32aef4a7a0c5588198351cd82d17ca185"}
+{"t": 1797686737.9532127, "actor": "bob", "text": "received blind signature, unblinded it: credential spTI_CkxQs... is valid", "event": "token"}
+{"t": 1797686737.968345, "actor": "bob", "text": "waiting for voting to open (block 123)"}
+{"t": 1797686737.9696398, "actor": "alice", "text": "received blind signature, unblinded it: credential bRRDgusnP8... is valid", "event": "token"}
+{"t": 1797686737.9709105, "actor": "alice", "text": "waiting for voting to open (block 123)"}
+{"t": 1797686738.0548997, "actor": "dave", "text": "received blind signature, unblinded it: credential 5mVh-3InZJ... is valid", "event": "token"}
+{"t": 1797686738.0566642, "actor": "dave", "text": "waiting for voting to open (block 123)"}
+{"t": 1797686738.9479773, "actor": "carol", "text": "received blind signature, unblinded it: credential NU9hxcyw_s... is valid", "event": "token"}
+{"t": 1797686738.9490025, "actor": "carol", "text": "waiting for voting to open (block 123)"}
+{"t": 1797686738.94902, "actor": "organizer", "text": "REJECTED REQ in block 116: member signature is invalid (not signed by this member)", "event": "rejected", "txid": "071630228790f868a44f436be9232323ca4973f8f55bf34f5ddf0de0804b5155", "index": 1, "height": 116, "kind": "REQ", "reason": "member signature is invalid (not signed by this member)"}
+{"t": 1797686772.413919, "actor": "carol", "text": "cast shielded ballot \"New 3D printer\" with credential NU9hxcyw_s..., tx 9a362d74f484373d...", "event": "vote", "txid": "9a362d74f484373d2de99c3b70f191bab39729ceec6248a29c4aa27b239a35b6", "option": 1}
+{"t": 1797686774.437396, "actor": "alice", "text": "cast shielded ballot \"New 3D printer\" with credential bRRDgusnP8..., tx 409db35d4ad56e80...", "event": "vote", "txid": "409db35d4ad56e807853b34b41a67b377ddca2fb8017e8d48b5589eea89e1e24", "option": 1}
+{"t": 1797686776.4633794, "actor": "bob", "text": "cast shielded ballot \"Competition travel\" with credential spTI_CkxQs..., tx 1a1bca3988322a1e...", "event": "vote", "txid": "1a1bca3988322a1efbaadfc7d9bab8a3a960f55add90e0f01bdd57b9e378debc", "option": 0}
+{"t": 1797686778.518431, "actor": "dave", "text": "cast shielded ballot \"Weekly workshop snacks\" with credential 5mVh-3InZJ..., tx ff0a713aa32b35a3...", "event": "vote", "txid": "ff0a713aa32b35a3b11d8767038b03b26ed1ec916c529b77ff50a22aacfaf3dd", "option": 2}
+{"t": 1797686778.5349436, "actor": "stage", "text": "Attack 2: dave tries to vote a second time"}
+{"t": 1797686781.248474, "actor": "organizer", "text": "ballot accepted in block 124: credential spTI_CkxQs... -> \"Competition travel\" (voter unknown)", "event": "ballot", "credential": "spTI_CkxQsLd1rVaxzeLA2TirLhiYOLqNo4jRgKyBeQ", "option": 0, "txid": "1a1bca3988322a1efbaadfc7d9bab8a3a960f55add90e0f01bdd57b9e378debc", "height": 124}
+{"t": 1797686781.248879, "actor": "organizer", "text": "ballot accepted in block 124: credential bRRDgusnP8... -> \"New 3D printer\" (voter unknown)", "event": "ballot", "credential": "bRRDgusnP8p3zoUUNQefw51zj8orCro-qVYGM87kjYg", "option": 1, "txid": "409db35d4ad56e807853b34b41a67b377ddca2fb8017e8d48b5589eea89e1e24", "height": 124}
+{"t": 1797686781.2491686, "actor": "organizer", "text": "ballot accepted in block 124: credential NU9hxcyw_s... -> \"New 3D printer\" (voter unknown)", "event": "ballot", "credential": "NU9hxcyw_sRs46nx72T1nWlUWAMa4MmZdgALbyUIfQ8", "option": 1, "txid": "9a362d74f484373d2de99c3b70f191bab39729ceec6248a29c4aa27b239a35b6", "height": 124}
+{"t": 1797686781.2495604, "actor": "organizer", "text": "ballot accepted in block 124: credential 5mVh-3InZJ... -> \"Weekly workshop snacks\" (voter unknown)", "event": "ballot", "credential": "5mVh-3InZJ9NjiFm83rog0qMJxpqkk3-fN7lLwFKp6k", "option": 2, "txid": "ff0a713aa32b35a3b11d8767038b03b26ed1ec916c529b77ff50a22aacfaf3dd", "height": 124}
+{"t": 1797686783.806142, "actor": "dave", "text": "cast shielded ballot \"Competition travel\" with credential 5mVh-3InZJ..., tx ca317795fbccb718...", "event": "vote", "txid": "ca317795fbccb7183a6dd4929337a33648012b9d6f42357a15ba57d563445d4f", "option": 0}
+{"t": 1797686783.8219545, "actor": "stage", "text": "Attack 3: mallory forges a credential"}
+{"t": 1797686783.9160533, "actor": "mallory", "text": "forging a credential without the club's signature"}
+{"t": 1797686785.9522438, "actor": "mallory", "text": "cast shielded ballot \"Competition travel\" with credential vDosRgmfqb..., tx 1a6e063651bb05cc...", "event": "vote", "txid": "1a6e063651bb05cc8f7320585b88d8b17c8661fcea538ee6f71dd8a8755d74a3", "option": 0}
+{"t": 1797686785.9690855, "actor": "stage", "text": "5. Voting closes; the organizer tallies, anchors the results and pays the winner"}
+{"t": 1797686787.3112977, "actor": "organizer", "text": "REJECTED BALLOT in block 125: credential already used: double vote", "event": "rejected", "txid": "ca317795fbccb7183a6dd4929337a33648012b9d6f42357a15ba57d563445d4f", "index": 1, "height": 125, "kind": "BALLOT", "reason": "credential already used: double vote"}
+{"t": 1797686791.3562458, "actor": "organizer", "text": "REJECTED BALLOT in block 126: credential is not signed by the club (not an eligible voter)", "event": "rejected", "txid": "1a6e063651bb05cc8f7320585b88d8b17c8661fcea538ee6f71dd8a8755d74a3", "index": 1, "height": 126, "kind": "BALLOT", "reason": "credential is not signed by the club (not an eligible voter)"}
+{"t": 1797686826.5217566, "actor": "organizer", "text": "voting closed. Tally: Competition travel: 1, New 3D printer: 2, Weekly workshop snacks: 1", "event": "tally", "tally": {"Competition travel": 1, "New 3D printer": 2, "Weekly workshop snacks": 1}}
+{"t": 1797686826.5218108, "actor": "organizer", "text": "published results.json (sha256 40e30ad4363d3469...) and anchored the hash on chain, tx 95c779378373f648...", "event": "anchored", "hash": "40e30ad4363d34690a1441b743e486346f76f71941df4e644cd30e6b09c73eac", "txid": "95c779378373f648c9733fde76ad6269879f229fcd5d4fa896ec4a3b1c3bdf38"}
+{"t": 1797686826.5218472, "actor": "organizer", "text": "winner \"New 3D printer\": paid 0.2 ZEC to its payee in the same shielded tx", "event": "payout", "option": 1, "address": "uregtest1mv88l5kwxhspp3lua9ed7yee8xely6ty54ve3vvht64h5w8fgl9gry9rhlaesfu75ljkns75nnwhym5nwgea35a4lwljdf6svuulwwsu", "amount_zat": 20000000}
+{"t": 1797686828.5980396, "actor": "stage", "text": "6. Alice checks that her own ballot was counted"}
+{"t": 1797686828.682464, "actor": "alice", "text": "my ballot is in the published results: \"New 3D printer\" in block 124", "event": "check_ok"}
+{"t": 1797686828.6959214, "actor": "stage", "text": "7. Independent audit from the chain, using only the viewing key"}
+{"t": 1797686828.9357717, "actor": "auditor", "text": "scanned 33 txs (blocks 115-134), decrypted 12 ballot-box notes with the viewing key", "event": "scan"}
+{"t": 1797686828.9358144, "actor": "auditor", "text": "recount: Competition travel: 1, New 3D printer: 2, Weekly workshop snacks: 1", "event": "recount", "tally": {"Competition travel": 1, "New 3D printer": 2, "Weekly workshop snacks": 1}}
+{"t": 1797686828.9358387, "actor": "auditor", "text": "PASS  Voting has closed on chain  (tip 134, voting ended at 132)", "event": "check", "ok": true}
+{"t": 1797686828.9358582, "actor": "auditor", "text": "PASS  Ballots checked: club-signed credential, used once, cast inside the voting window  (4 valid ballots, 2 rejected)", "event": "check", "ok": true}
+{"t": 1797686828.9358747, "actor": "auditor", "text": "PASS  No more ballots than registered members  (4 ballots / 4 credentials issued to roster members)", "event": "check", "ok": true}
+{"t": 1797686828.9358897, "actor": "auditor", "text": "PASS  Published results equal the independent recount  (tally, registrations and all 4 ballots match)", "event": "check", "ok": true}
+{"t": 1797686828.935904, "actor": "auditor", "text": "PASS  Published results hash is anchored on chain  (tx 95c779378373f648... in block 134)", "event": "check", "ok": true}
+{"t": 1797686828.935919, "actor": "auditor", "text": "PASS  Budget paid to the winner \"New 3D printer\", in the results transaction  (0.2 ZEC to uregtest1mv88l5kwxhs..., tx 95c779378373f648...)", "event": "check", "ok": true}
+{"t": 1797686828.9359336, "actor": "auditor", "text": "PASS  No other money left the ballot box during the vote  (only the voted payout)", "event": "check", "ok": true}
+{"t": 1797686828.9359484, "actor": "auditor", "text": "VERDICT: VERIFIED", "event": "verdict", "ok": true}
+{"t": 1797686829.174377, "actor": "auditor", "text": "scanned 33 txs (blocks 115-134), decrypted 12 ballot-box notes with the viewing key", "event": "scan"}
+{"t": 1797686829.1744223, "actor": "auditor", "text": "recount: Competition travel: 1, New 3D printer: 2, Weekly workshop snacks: 1", "event": "recount", "tally": {"Competition travel": 1, "New 3D printer": 2, "Weekly workshop snacks": 1}}
+{"t": 1797686829.1744602, "actor": "auditor", "text": "PASS  Voting has closed on chain  (tip 134, voting ended at 132)", "event": "check", "ok": true}
+{"t": 1797686829.1744792, "actor": "auditor", "text": "PASS  Ballots checked: club-signed credential, used once, cast inside the voting window  (4 valid ballots, 2 rejected)", "event": "check", "ok": true}
+{"t": 1797686829.174496, "actor": "auditor", "text": "PASS  No more ballots than registered members  (4 ballots / 4 credentials issued to roster members)", "event": "check", "ok": true}
+{"t": 1797686829.1745117, "actor": "auditor", "text": "PASS  Published results equal the independent recount  (tally, registrations and all 4 ballots match)", "event": "check", "ok": true}
+{"t": 1797686829.1745257, "actor": "auditor", "text": "PASS  Published results hash is anchored on chain  (tx 95c779378373f648... in block 134)", "event": "check", "ok": true}
+{"t": 1797686829.1745405, "actor": "auditor", "text": "PASS  Budget paid to the winner \"New 3D printer\", in the results transaction  (0.2 ZEC to uregtest1mv88l5kwxhs..., tx 95c779378373f648...)", "event": "check", "ok": true}
+{"t": 1797686829.1745553, "actor": "auditor", "text": "PASS  No other money left the ballot box during the vote  (only the voted payout)", "event": "check", "ok": true}
+{"t": 1797686829.1745708, "actor": "auditor", "text": "VERDICT: VERIFIED", "event": "verdict", "ok": true}
+{"t": 1797686829.4127069, "actor": "auditor", "text": "scanned 33 txs (blocks 115-134), decrypted 12 ballot-box notes with the viewing key", "event": "scan"}
+{"t": 1797686829.4127536, "actor": "auditor", "text": "recount: Competition travel: 1, New 3D printer: 2, Weekly workshop snacks: 1", "event": "recount", "tally": {"Competition travel": 1, "New 3D printer": 2, "Weekly workshop snacks": 1}}
+{"t": 1797686829.4127781, "actor": "auditor", "text": "PASS  Voting has closed on chain  (tip 134, voting ended at 132)", "event": "check", "ok": true}
+{"t": 1797686829.4127977, "actor": "auditor", "text": "PASS  Ballots checked: club-signed credential, used once, cast inside the voting window  (4 valid ballots, 2 rejected)", "event": "check", "ok": true}
+{"t": 1797686829.412814, "actor": "auditor", "text": "PASS  No more ballots than registered members  (4 ballots / 4 credentials issued to roster members)", "event": "check", "ok": true}
+{"t": 1797686829.4128406, "actor": "auditor", "text": "PASS  Published results equal the independent recount  (tally, registrations and all 4 ballots match)", "event": "check", "ok": true}
+{"t": 1797686829.4128554, "actor": "auditor", "text": "PASS  Published results hash is anchored on chain  (tx 95c779378373f648... in block 134)", "event": "check", "ok": true}
+{"t": 1797686829.4128685, "actor": "auditor", "text": "PASS  Budget paid to the winner \"New 3D printer\", in the results transaction  (0.2 ZEC to uregtest1mv88l5kwxhs..., tx 95c779378373f648...)", "event": "check", "ok": true}
+{"t": 1797686829.4128833, "actor": "auditor", "text": "PASS  No other money left the ballot box during the vote  (only the voted payout)", "event": "check", "ok": true}
+{"t": 1797686829.4128985, "actor": "auditor", "text": "VERDICT: VERIFIED", "event": "verdict", "ok": true}
+{"t": 1797686829.4311302, "actor": "stage", "text": "8. A tampered results file is caught"}
+{"t": 1797686829.6621637, "actor": "auditor", "text": "scanned 33 txs (blocks 115-134), decrypted 12 ballot-box notes with the viewing key", "event": "scan"}
+{"t": 1797686829.6622155, "actor": "auditor", "text": "recount: Competition travel: 1, New 3D printer: 2, Weekly workshop snacks: 1", "event": "recount", "tally": {"Competition travel": 1, "New 3D printer": 2, "Weekly workshop snacks": 1}}
+{"t": 1797686829.6622407, "actor": "auditor", "text": "PASS  Voting has closed on chain  (tip 134, voting ended at 132)", "event": "check", "ok": true}
+{"t": 1797686829.6622603, "actor": "auditor", "text": "PASS  Ballots checked: club-signed credential, used once, cast inside the voting window  (4 valid ballots, 2 rejected)", "event": "check", "ok": true}
+{"t": 1797686829.6622865, "actor": "auditor", "text": "PASS  No more ballots than registered members  (4 ballots / 4 credentials issued to roster members)", "event": "check", "ok": true}
+{"t": 1797686829.6623034, "actor": "auditor", "text": "FAIL  Published results equal the independent recount  (tally: published {'Competition travel': 1, 'New 3D printer': 2, 'Weekly workshop snacks': 3} vs recount {'Competition travel': 1, 'New 3D printer': 2, 'Weekly workshop snacks': 1})", "event": "check", "ok": false}
+{"t": 1797686829.66232, "actor": "auditor", "text": "FAIL  Published results hash is anchored on chain  (no RESULT memo with this hash reached the ballot box)", "event": "check", "ok": false}
+{"t": 1797686829.6623344, "actor": "auditor", "text": "PASS  Budget paid to the winner \"New 3D printer\", in the results transaction  (0.2 ZEC to uregtest1mv88l5kwxhs..., tx 95c779378373f648...)", "event": "check", "ok": true}
+{"t": 1797686829.6623693, "actor": "auditor", "text": "PASS  No other money left the ballot box during the vote  (only the voted payout)", "event": "check", "ok": true}
+{"t": 1797686829.662391, "actor": "auditor", "text": "VERDICT: PROBLEMS FOUND", "event": "verdict", "ok": false}
+{"t": 1797686829.6800857, "actor": "stage", "text": "9. What a chain observer sees"}

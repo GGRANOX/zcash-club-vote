@@ -1,0 +1,75 @@
+{
+  "election_id": "c4394387c38105dd",
+  "title": "Robotics Club: spring budget",
+  "question": "What should the club spend its spring budget on?",
+  "options": [
+    "Competition travel",
+    "New 3D printer",
+    "Weekly workshop snacks"
+  ],
+  "tally": {
+    "Competition travel": 1,
+    "New 3D printer": 2,
+    "Weekly workshop snacks": 1
+  },
+  "winner": "New 3D printer",
+  "payout": {
+    "option": 1,
+    "address": "uregtest1mv88l5kwxhspp3lua9ed7yee8xely6ty54ve3vvht64h5w8fgl9gry9rhlaesfu75ljkns75nnwhym5nwgea35a4lwljdf6svuulwwsu",
+    "amount_zat": 20000000
+  },
+  "registered_members": [
+    "alice",
+    "bob",
+    "carol",
+    "dave"
+  ],
+  "eligible_members": 4,
+  "ballots": [
+    {
+      "credential": "spTI_CkxQsLd1rVaxzeLA2TirLhiYOLqNo4jRgKyBeQ",
+      "option": 0,
+      "txid": "1a1bca3988322a1efbaadfc7d9bab8a3a960f55add90e0f01bdd57b9e378debc",
+      "height": 124
+    },
+    {
+      "credential": "bRRDgusnP8p3zoUUNQefw51zj8orCro-qVYGM87kjYg",
+      "option": 1,
+      "txid": "409db35d4ad56e807853b34b41a67b377ddca2fb8017e8d48b5589eea89e1e24",
+      "height": 124
+    },
+    {
+      "credential": "NU9hxcyw_sRs46nx72T1nWlUWAMa4MmZdgALbyUIfQ8",
+      "option": 1,
+      "txid": "9a362d74f484373d2de99c3b70f191bab39729ceec6248a29c4aa27b239a35b6",
+      "height": 124
+    },
+    {
+      "credential": "5mVh-3InZJ9NjiFm83rog0qMJxpqkk3-fN7lLwFKp6k",
+      "option": 2,
+      "txid": "ff0a713aa32b35a3b11d8767038b03b26ed1ec916c529b77ff50a22aacfaf3dd",
+      "height": 124
+    }
+  ],
+  "rejected": [
+    {
+      "txid": "071630228790f868a44f436be9232323ca4973f8f55bf34f5ddf0de0804b5155",
+      "height": 116,
+      "kind": "REQ",
+      "reason": "member signature is invalid (not signed by this member)"
+    },
+    {
+      "txid": "ca317795fbccb7183a6dd4929337a33648012b9d6f42357a15ba57d563445d4f",
+      "height": 125,
+      "kind": "BALLOT",
+      "reason": "credential already used: double vote"
+    },
+    {
+      "txid": "1a6e063651bb05cc8f7320585b88d8b17c8661fcea538ee6f71dd8a8755d74a3",
+      "height": 126,
+      "kind": "BALLOT",
+      "reason": "credential is not signed by the club (not an eligible voter)"
+    }
+  ],
+  "voting_ends": 132
+}

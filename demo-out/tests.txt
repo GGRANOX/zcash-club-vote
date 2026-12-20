@@ -1,0 +1,35 @@
+test_bad_option_and_wrong_election (tests.test_clubvote.BallotTests.test_bad_option_and_wrong_election) ... ok
+test_double_vote_counts_once (tests.test_clubvote.BallotTests.test_double_vote_counts_once) ... ok
+test_forged_credential_rejected (tests.test_clubvote.BallotTests.test_forged_credential_rejected) ... ok
+test_honest_vote_and_tally (tests.test_clubvote.BallotTests.test_honest_vote_and_tally) ... ok
+test_order_independent (tests.test_clubvote.BallotTests.test_order_independent) ... ok
+test_same_output_listed_twice_processed_once (tests.test_clubvote.BallotTests.test_same_output_listed_twice_processed_once) ... ok
+test_signature_of_another_credential_rejected (tests.test_clubvote.BallotTests.test_signature_of_another_credential_rejected) ... ok
+test_voting_window (tests.test_clubvote.BallotTests.test_voting_window) ... ok
+test_credential_is_bound_to_one_election (tests.test_clubvote.BlindSignatureTests.test_credential_is_bound_to_one_election) ... ok
+test_random_signature_does_not_verify (tests.test_clubvote.BlindSignatureTests.test_random_signature_does_not_verify) ... ok
+test_signer_never_sees_the_credential_hash (tests.test_clubvote.BlindSignatureTests.test_signer_never_sees_the_credential_hash) ... ok
+test_unblinded_signature_verifies (tests.test_clubvote.BlindSignatureTests.test_unblinded_signature_verifies) ... ok
+test_budget_needs_a_payee_per_option (tests.test_clubvote.BudgetTests.test_budget_needs_a_payee_per_option) ... ok
+test_no_ballots_pays_nothing (tests.test_clubvote.BudgetTests.test_no_ballots_pays_nothing) ... ok
+test_payout_memo_roundtrip_and_not_counted (tests.test_clubvote.BudgetTests.test_payout_memo_roundtrip_and_not_counted) ... ok
+test_tie_pays_nothing (tests.test_clubvote.BudgetTests.test_tie_pays_nothing) ... ok
+test_winner_gets_the_budget (tests.test_clubvote.BudgetTests.test_winner_gets_the_budget) ... ok
+test_all_memos_fit_in_512_bytes (tests.test_clubvote.ProtocolTests.test_all_memos_fit_in_512_bytes) ... ok
+test_foreign_memo_ignored_and_garbage_rejected (tests.test_clubvote.ProtocolTests.test_foreign_memo_ignored_and_garbage_rejected) ... ok
+test_manifest_tampering_detected (tests.test_clubvote.ProtocolTests.test_manifest_tampering_detected) ... ok
+test_manifest_validation (tests.test_clubvote.ProtocolTests.test_manifest_validation) ... ok
+test_roundtrip (tests.test_clubvote.ProtocolTests.test_roundtrip) ... ok
+test_index_outside_roster_rejected (tests.test_clubvote.RegistrationTests.test_index_outside_roster_rejected) ... ok
+test_members_register (tests.test_clubvote.RegistrationTests.test_members_register) ... ok
+test_outsider_claiming_a_seat_is_rejected (tests.test_clubvote.RegistrationTests.test_outsider_claiming_a_seat_is_rejected) ... ok
+test_registration_window (tests.test_clubvote.RegistrationTests.test_registration_window) ... ok
+test_second_credential_for_same_member_rejected (tests.test_clubvote.RegistrationTests.test_second_credential_for_same_member_rejected) ... ok
+test_result_anchor_is_recorded (tests.test_clubvote.ResultsTests.test_result_anchor_is_recorded) ... ok
+test_results_hide_who_voted_what (tests.test_clubvote.ResultsTests.test_results_hide_who_voted_what) ... ok
+test_tampered_results_change_the_hash (tests.test_clubvote.ResultsTests.test_tampered_results_change_the_hash) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.721s
+
+OK

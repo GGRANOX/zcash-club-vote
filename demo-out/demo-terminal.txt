@@ -1,0 +1,140 @@
+
+=== 1. Members create keys; the club collects a roster
+[13:25:15] alice     created member key 1d1fd13cd64b...
+[13:25:15] bob       created member key f745e6e47d3d...
+[13:25:15] carol     created member key 81390a946c07...
+[13:25:15] dave      created member key e9f296ef6899...
+[13:25:15] mallory   created member key 64245336aee1...
+
+=== 2. Organizer creates the vote, with a budget that follows the result
+[13:25:16] organizer created vote c4394387c38105dd: "Robotics Club: spring budget"
+[13:25:16] organizer registration blocks 115-122, voting blocks 123-132, 4 members on roster
+[13:25:16] organizer budget 0.2 ZEC goes automatically to the winning option's payee
+[13:25:16] organizer published manifest + ballot box full viewing key (uviewregtest12hz7l07aa...)
+
+=== 3. Registration: members get blind-signed credentials
+[13:25:16] organizer ballot box open for vote c4394387c38105dd, watching shielded notes
+[13:25:20] bob       asked for a blind credential as member #1 (memo 462 B), tx 686ce723f796d99d...
+[13:25:22] alice     asked for a blind credential as member #0 (memo 462 B), tx 27d371da4a18b0b5...
+[13:25:24] dave      asked for a blind credential as member #3 (memo 462 B), tx eccb36e23bc4267e...
+[13:25:26] carol     asked for a blind credential as member #2 (memo 462 B), tx fc953d36da78eb6a...
+
+=== Attack 1: mallory (not on the roster) claims alice's seat
+[13:25:28] mallory   asked for a blind credential as member #0 (memo 462 B), tx 071630228790f868...
+
+=== 4. Voting: anonymous shielded ballots
+[miner 13:25:30] block 115
+[13:25:30] organizer alice proved roster membership (block 115): blind-signing credential
+[13:25:30] organizer bob proved roster membership (block 115): blind-signing credential
+[13:25:30] organizer carol proved roster membership (block 115): blind-signing credential
+[13:25:30] organizer dave proved roster membership (block 115): blind-signing credential
+[13:25:36] organizer sent 4 blind-signed credential(s) in shielded tx 40fa93242ceb84b0...
+[13:25:37] bob       received blind signature, unblinded it: credential spTI_CkxQs... is valid
+[13:25:37] bob       waiting for voting to open (block 123)
+[13:25:37] alice     received blind signature, unblinded it: credential bRRDgusnP8... is valid
+[13:25:37] alice     waiting for voting to open (block 123)
+[13:25:38] dave      received blind signature, unblinded it: credential 5mVh-3InZJ... is valid
+[13:25:38] dave      waiting for voting to open (block 123)
+[miner 13:25:38] block 116
+[13:25:38] carol     received blind signature, unblinded it: credential NU9hxcyw_s... is valid
+[13:25:38] carol     waiting for voting to open (block 123)
+[13:25:38] organizer REJECTED REQ in block 116: member signature is invalid (not signed by this member)
+[miner 13:25:42] block 117
+[miner 13:25:47] block 118
+[miner 13:25:52] block 119
+[miner 13:25:56] block 120
+[miner 13:26:01] block 121
+[miner 13:26:05] block 122
+[miner 13:26:10] block 123
+[13:26:12] carol     cast shielded ballot "New 3D printer" with credential NU9hxcyw_s..., tx 9a362d74f484373d...
+[13:26:14] alice     cast shielded ballot "New 3D printer" with credential bRRDgusnP8..., tx 409db35d4ad56e80...
+[13:26:16] bob       cast shielded ballot "Competition travel" with credential spTI_CkxQs..., tx 1a1bca3988322a1e...
+[13:26:18] dave      cast shielded ballot "Weekly workshop snacks" with credential 5mVh-3InZJ..., tx ff0a713aa32b35a3...
+
+=== Attack 2: dave tries to vote a second time
+[13:26:21] organizer ballot accepted in block 124: credential spTI_CkxQs... -> "Competition travel" (voter unknown)
+[13:26:21] organizer ballot accepted in block 124: credential bRRDgusnP8... -> "New 3D printer" (voter unknown)
+[13:26:21] organizer ballot accepted in block 124: credential NU9hxcyw_s... -> "New 3D printer" (voter unknown)
+[13:26:21] organizer ballot accepted in block 124: credential 5mVh-3InZJ... -> "Weekly workshop snacks" (voter unknown)
+[miner 13:26:21] block 124
+[13:26:23] dave      cast shielded ballot "Competition travel" with credential 5mVh-3InZJ..., tx ca317795fbccb718...
+
+=== Attack 3: mallory forges a credential
+[13:26:23] mallory   forging a credential without the club's signature
+[13:26:25] mallory   cast shielded ballot "Competition travel" with credential vDosRgmfqb..., tx 1a6e063651bb05cc...
+
+=== 5. Voting closes; the organizer tallies, anchors the results and pays the winner
+[miner 13:26:27] block 125
+[13:26:27] organizer REJECTED BALLOT in block 125: credential already used: double vote
+[13:26:31] organizer REJECTED BALLOT in block 126: credential is not signed by the club (not an eligible voter)
+[miner 13:26:31] block 126
+[miner 13:26:36] block 127
+[miner 13:26:41] block 128
+[miner 13:26:45] block 129
+[miner 13:26:50] block 130
+[miner 13:26:54] block 131
+[miner 13:26:59] block 132
+[miner 13:27:03] block 133
+[13:27:06] organizer voting closed. Tally: Competition travel: 1, New 3D printer: 2, Weekly workshop snacks: 1
+[13:27:06] organizer published results.json (sha256 40e30ad4363d3469...) and anchored the hash on chain, tx 95c779378373f648...
+[13:27:06] organizer winner "New 3D printer": paid 0.2 ZEC to its payee in the same shielded tx
+[miner 13:27:08] block 134
+printer shop wallet balance: 0.2 ZEC
+
+=== 6. Alice checks that her own ballot was counted
+[13:27:08] alice     my ballot is in the published results: "New 3D printer" in block 124
+
+=== 7. Independent audit from the chain, using only the viewing key
+[13:27:08] auditor   scanned 33 txs (blocks 115-134), decrypted 12 ballot-box notes with the viewing key
+[13:27:08] auditor   recount: Competition travel: 1, New 3D printer: 2, Weekly workshop snacks: 1
+[13:27:08] auditor   PASS  Voting has closed on chain  (tip 134, voting ended at 132)
+[13:27:08] auditor   PASS  Ballots checked: club-signed credential, used once, cast inside the voting window  (4 valid ballots, 2 rejected)
+[13:27:08] auditor   PASS  No more ballots than registered members  (4 ballots / 4 credentials issued to roster members)
+[13:27:08] auditor   PASS  Published results equal the independent recount  (tally, registrations and all 4 ballots match)
+[13:27:08] auditor   PASS  Published results hash is anchored on chain  (tx 95c779378373f648... in block 134)
+[13:27:08] auditor   PASS  Budget paid to the winner "New 3D printer", in the results transaction  (0.2 ZEC to uregtest1mv88l5kwxhs..., tx 95c779378373f648...)
+[13:27:08] auditor   PASS  No other money left the ballot box during the vote  (only the voted payout)
+[13:27:08] auditor   VERDICT: VERIFIED
+[13:27:09] auditor   scanned 33 txs (blocks 115-134), decrypted 12 ballot-box notes with the viewing key
+[13:27:09] auditor   recount: Competition travel: 1, New 3D printer: 2, Weekly workshop snacks: 1
+[13:27:09] auditor   PASS  Voting has closed on chain  (tip 134, voting ended at 132)
+[13:27:09] auditor   PASS  Ballots checked: club-signed credential, used once, cast inside the voting window  (4 valid ballots, 2 rejected)
+[13:27:09] auditor   PASS  No more ballots than registered members  (4 ballots / 4 credentials issued to roster members)
+[13:27:09] auditor   PASS  Published results equal the independent recount  (tally, registrations and all 4 ballots match)
+[13:27:09] auditor   PASS  Published results hash is anchored on chain  (tx 95c779378373f648... in block 134)
+[13:27:09] auditor   PASS  Budget paid to the winner "New 3D printer", in the results transaction  (0.2 ZEC to uregtest1mv88l5kwxhs..., tx 95c779378373f648...)
+[13:27:09] auditor   PASS  No other money left the ballot box during the vote  (only the voted payout)
+[13:27:09] auditor   VERDICT: VERIFIED
+[13:27:09] auditor   scanned 33 txs (blocks 115-134), decrypted 12 ballot-box notes with the viewing key
+[13:27:09] auditor   recount: Competition travel: 1, New 3D printer: 2, Weekly workshop snacks: 1
+[13:27:09] auditor   PASS  Voting has closed on chain  (tip 134, voting ended at 132)
+[13:27:09] auditor   PASS  Ballots checked: club-signed credential, used once, cast inside the voting window  (4 valid ballots, 2 rejected)
+[13:27:09] auditor   PASS  No more ballots than registered members  (4 ballots / 4 credentials issued to roster members)
+[13:27:09] auditor   PASS  Published results equal the independent recount  (tally, registrations and all 4 ballots match)
+[13:27:09] auditor   PASS  Published results hash is anchored on chain  (tx 95c779378373f648... in block 134)
+[13:27:09] auditor   PASS  Budget paid to the winner "New 3D printer", in the results transaction  (0.2 ZEC to uregtest1mv88l5kwxhs..., tx 95c779378373f648...)
+[13:27:09] auditor   PASS  No other money left the ballot box during the vote  (only the voted payout)
+[13:27:09] auditor   VERDICT: VERIFIED
+
+=== 8. A tampered results file is caught
+[13:27:09] auditor   scanned 33 txs (blocks 115-134), decrypted 12 ballot-box notes with the viewing key
+[13:27:09] auditor   recount: Competition travel: 1, New 3D printer: 2, Weekly workshop snacks: 1
+[13:27:09] auditor   PASS  Voting has closed on chain  (tip 134, voting ended at 132)
+[13:27:09] auditor   PASS  Ballots checked: club-signed credential, used once, cast inside the voting window  (4 valid ballots, 2 rejected)
+[13:27:09] auditor   PASS  No more ballots than registered members  (4 ballots / 4 credentials issued to roster members)
+[13:27:09] auditor   FAIL  Published results equal the independent recount  (tally: published {'Competition travel': 1, 'New 3D printer': 2, 'Weekly workshop snacks': 3} vs recount {'Competition travel': 1, 'New 3D printer': 2, 'Weekly workshop snacks': 1})
+[13:27:09] auditor   FAIL  Published results hash is anchored on chain  (no RESULT memo with this hash reached the ballot box)
+[13:27:09] auditor   PASS  Budget paid to the winner "New 3D printer", in the results transaction  (0.2 ZEC to uregtest1mv88l5kwxhs..., tx 95c779378373f648...)
+[13:27:09] auditor   PASS  No other money left the ballot box during the vote  (only the voted payout)
+[13:27:09] auditor   VERDICT: PROBLEMS FOUND
+
+=== 9. What a chain observer sees
+Public view of ballot tx 1a1bca3988322a1efbaadfc7d9bab8a3a960f55add90e0f01bdd57b9e378debc
+  block height          124
+  transparent inputs    0
+  transparent outputs   0
+  sapling spends/outs   0/0
+  orchard actions       2  (each: nullifier, commitment, 580-byte ciphertext)
+  orchard value balance 0.00010000 (the fee)
+  sender, recipient, amount, memo: encrypted
+

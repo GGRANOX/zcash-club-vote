@@ -1,0 +1,51 @@
+{
+  "election_id": "c4394387c38105dd",
+  "version": 1,
+  "network": "regtest",
+  "title": "Robotics Club: spring budget",
+  "question": "What should the club spend its spring budget on?",
+  "options": [
+    "Competition travel",
+    "New 3D printer",
+    "Weekly workshop snacks"
+  ],
+  "roster": [
+    {
+      "name": "alice",
+      "pubkey": "1d1fd13cd64b91afe992fe3e6ea6907409e6dd0ed8eb378eeadba3c5ddb8edf9",
+      "address": "uregtest1d9pulwxxh5qufd0zsksnrhs3vwp7n94w5u64lm2lz7lll0akyd7hze3v0rwevtqt2hn82jmxf8ydhsl40ppsk6c5umrv8qk0csl2lxds"
+    },
+    {
+      "name": "bob",
+      "pubkey": "f745e6e47d3ddfa29a52d1bb491d895579b79d409a01d3ccbc5f45bec4c92924",
+      "address": "uregtest1ta5m0usuuqv9hkgyzkmeh7xgmnue0zwqp6hd3zwxu604synpy3dh2s2vxq7ucerlv4w54n7suqznjhldy839sh4dnqkzctefegxuezsd"
+    },
+    {
+      "name": "carol",
+      "pubkey": "81390a946c07b0be6c22a7c81c7f196a52926b2f033d1cf254c9c2a7b524dc8d",
+      "address": "uregtest1yeeg57l5wctdf864dw24gx7rsxdprvtxpefjuyqja2s0awttvpxuruukrynqwer6xm4rh96zzlktang04pn799aqcrzvnajs0yvl4sne"
+    },
+    {
+      "name": "dave",
+      "pubkey": "e9f296ef68994fcf10e1b061bff5e37e73f0373c4c81c3e9f597a7fe6298cda4",
+      "address": "uregtest17lgudt6rc2u369ajxd96ardqfmw20e0cx8dp7d2zm4azppvea8x3dgqkrr0ged4crw7gpewqtcctw2j33y338p225eqvfydqcvacw6zn"
+    }
+  ],
+  "ballot_box": "uregtest12ukrz0luegwh2zvlr5lt5rdnshtx8nt4cyz6exlayp2603u4lga9x7pe8lchd2te0f976aw6rlzaj52rjvyj9a4x9wngq7wn2s0c5h0d",
+  "ballot_box_viewing_key": "uviewregtest12hz7l07aaj3kcenx3rxwdqxh67aun6sy229u3lent7wlns2pqr52a2fuusqpfd8l3r2jtwzgwh0pwp8hza8mmcshxa6dk5k09egjuxywj4yxuycy3u6plkfz8mz0w05f0a00aetxhz0elm6tkj5cj7ejhdqhmgvgwjmd9m7tnnc2xeauqgz4rrtxrtfrpsvv0rry3yluw7wf3m87sq89h382dpe5q8l4wsgdrf0ep2utxk6zntj6jlvke7rcts0a4qpw6wlcksfvuru5y23yhfqqtuxvs4cv30cf423rg2d85l4zff5xkptue7ednnny0f5an7h78949gmany79hpjyzfeutra6fprlvyp5gn90hk8wpqkr6g3zkrpgsvyyetzas5fneueml3ngm3x8cu24m4hecqzzdlcs5uuyn8tsk6nwhp024rwq72rdsvxccpmxpn5ngwxu3juq0m0vq7wtq8x6575r9e2435039z2ttzvmxhg0z0krc",
+  "blind_key": {
+    "n": "0xb530d436144079fc43a862db7f0cb5d2a8f4b3dab72690c22797c4f57b387eac77a99017a89aa9e58f37e75b0e08efe255c518100ea30a5d39ca2ba105969cfd9f2023db7c432d0ea7b0b2afeffd035e9b106c5102181c33357d2e5c42b41db0260219ce3404a8ffbe2b7d2fd4b131f5a1a80cda32173c6f4b8fc26be28a8e2ca161214b0ef1ac26352164a3664deff3c3fad11abbed88fe6f7ef9475099ee1242cbbefb6f5820d9711766400cdf9784990ba96a4164cd70b5663bed2d19dffae9880d80c652967f4295ecc9fc99ef374853fa3b049a11994460ad5b63f97cf257bc0adbed54d2bb4fafb0fb7d07154716d4791d0400665c662ec7b17d9666ef",
+    "e": 65537
+  },
+  "budget": {
+    "amount_zat": 20000000,
+    "payees": [
+      "uregtest104myxz07jl6fklp4v0kganv9hczm8xjkszxq7sch034l8q9tlqtyfr0eunvq2mge9je58h85qnv9chprsv4rm22lx649rxgdjgw96lmh",
+      "uregtest1mv88l5kwxhspp3lua9ed7yee8xely6ty54ve3vvht64h5w8fgl9gry9rhlaesfu75ljkns75nnwhym5nwgea35a4lwljdf6svuulwwsu",
+      "uregtest1zvfytztwrq5r9w0ystvp52c9w2fg2fe8fptf8n6xdmrkm45su2elsw6xfr2khz66t9uug89ng5dy7p44sn8tds2lxu2s2nmqmva6zatv"
+    ]
+  },
+  "opens_at": 115,
+  "registration_ends": 122,
+  "voting_ends": 132
+}

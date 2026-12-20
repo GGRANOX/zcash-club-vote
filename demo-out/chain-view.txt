@@ -1,0 +1,8 @@
+Public view of ballot tx 1a1bca3988322a1efbaadfc7d9bab8a3a960f55add90e0f01bdd57b9e378debc
+  block height          124
+  transparent inputs    0
+  transparent outputs   0
+  sapling spends/outs   0/0
+  orchard actions       2  (each: nullifier, commitment, 580-byte ciphertext)
+  orchard value balance 0.00010000 (the fee)
+  sender, recipient, amount, memo: encrypted

@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+auditor-rs/target/
+demo-out/election/
+*.tmp
